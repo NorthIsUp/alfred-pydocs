@@ -8,6 +8,19 @@
 	<string>Productivity</string>
 	<key>connections</key>
 	<dict>
+		<key>4F1D2A6E-7B3C-4E8A-9C21-5D0E6F7A8B91</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>9A2B3C4D-5E6F-4A7B-8C9D-0E1F2A3B4C5D</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
 		<key>17A41593-5622-45DD-B2EA-2D903630325C</key>
 		<array>
 			<dict>
@@ -97,6 +110,38 @@
 	<string>Python Docs</string>
 	<key>objects</key>
 	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>availableviaurlhandler</key>
+				<false/>
+				<key>triggerid</key>
+				<string>we-love-update</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.external</string>
+			<key>uid</key>
+			<string>4F1D2A6E-7B3C-4E8A-9C21-5D0E6F7A8B91</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>launchmode</key>
+				<integer>1</integer>
+				<key>path</key>
+				<string>update.alfredui</string>
+				<key>stackview</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.userinterface.alfredui</string>
+			<key>uid</key>
+			<string>9A2B3C4D-5E6F-4A7B-8C9D-0E1F2A3B4C5D</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
 		<dict>
 			<key>config</key>
 			<dict>
@@ -425,6 +470,22 @@ esac</string>
 	<string></string>
 	<key>uidata</key>
 	<dict>
+		<key>4F1D2A6E-7B3C-4E8A-9C21-5D0E6F7A8B91</key>
+		<dict>
+			<key>note</key>
+			<string>we-love-alfred update window (Open progress window in `py update`)</string>
+			<key>xpos</key>
+			<real>200</real>
+			<key>ypos</key>
+			<real>40</real>
+		</dict>
+		<key>9A2B3C4D-5E6F-4A7B-8C9D-0E1F2A3B4C5D</key>
+		<dict>
+			<key>xpos</key>
+			<real>400</real>
+			<key>ypos</key>
+			<real>40</real>
+		</dict>
 		<key>17A41593-5622-45DD-B2EA-2D903630325C</key>
 		<dict>
 			<key>xpos</key>
