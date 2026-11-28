@@ -9,7 +9,7 @@ is, and press Enter to open its docs. ⌘C copies the code.
 | `ty` | ty rules | `ty unresolved-import` |
 | `pyright` | pyright rules (`report*` settings) | `pyright optional member` |
 | `pep` | PEPs | `pep 8`, `pep type hints` |
-| `pydocs` | the standard library's classes, functions and modules | `pydocs dict`, `pydocs pathlib` |
+| `pydocs` | the standard library's classes, functions and modules, in a window with each page beside the results (Alfred 6) | `pydocs dict`, `pydocs pathlib` |
 | `py` | all of the above | `py dict`, `py typing` |
 
 Install: download `alfred-pydocs.alfredworkflow` from the
